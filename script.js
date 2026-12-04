@@ -1,6 +1,4 @@
 // Monthly Expense Data Visualization - Live Expense Tracker
-// This script is safe to load with the current HTML, even if the tracker section
-// has not yet been added. Tracker features activate when the expected HTML IDs exist.
 
 const categories = [
   "House Rent & Maint.",
