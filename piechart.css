@@ -1,5 +1,4 @@
-/* Athira's contribution: pie chart sectors created with CSS conic-gradient(). */
-/* The .pie shape and dimensions are defined separately in style.css. */
+
 
 .pie-chart-1 {
     background: conic-gradient(#2e7d32 0.0000% 25.6020%, #1565c0 25.6020% 31.9698%, #f9a825 31.9698% 37.1137%, #c62828 37.1137% 42.6708%, #6a1b9a 42.6708% 46.1621%, #00838f 46.1621% 47.7076%, #ef6c00 47.7076% 54.0186%, #546e7a 54.0186% 57.0499%, #ad1457 57.0499% 75.2938%, #283593 75.2938% 78.6761%, #558b2f 78.6761% 80.4859%, #6d4c41 80.4859% 82.4814%, #00897b 82.4814% 88.0593%, #5e35b1 88.0593% 89.8069%, #3949ab 89.8069% 100.0000%);
